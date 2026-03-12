@@ -1,0 +1,90 @@
+@font-face {
+    font-family: Neue;
+    src: url("../ttf/NeueHaasDisplayRoman.ttf");
+}
+
+:root {
+    --color-bg: #313628;
+    --color-font: bisque;
+    --color-active: beige;
+    --color-black: black;
+    --color-white: azure;
+    --font-sans: Neue;
+}
+
+::selection {
+    background: var(--color-font);
+    color: var(--color-bg);
+}
+
+::-moz-selection {
+    background: var(--color-font);
+    color: var(--color-bg);
+}
+
+:focus-visible {
+    outline: 2px solid #ffd700;
+    outline-offset: 2px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+     -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-font);
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    font-family: var(--font-sans);
+    letter-spacing: 1.1pt;
+}
+
+main {
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    padding: 20px 0px;
+}
+
+#chessboard{
+    width: 40vw;
+    height: 40vw;
+    display: grid;
+    grid-template-columns: repeat(8,1fr);
+    grid-auto-rows: 1fr;
+    gap: 0px;
+}
+
+.box{
+    width: 100%;
+    height: 100%;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box p {
+    color: red;
+    font-weight: bold;
+}
+
+@media (max-width:480px) {
+    body {
+        padding: 10px;
+    }
+    #chessboard{
+        width: 90vw;
+        height: 90vw;
+    }
+}

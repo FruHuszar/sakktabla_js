@@ -1,0 +1,90 @@
+:root {
+    --color-theme-bg: #313628;
+    --color-theme-font: bisque;
+    --color-theme-active: beige;
+    --color-theme-black: black;
+    --color-theme-white: azure;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    background-color: var(--color-theme-bg);
+    color: var(--color-theme-font);
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+main {
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    margin-top: 3vh;
+    padding: 12.5px 30px;
+    border: 0;
+    border-radius: 100px;
+    background-color: var(--color-theme-font);
+    color: var(--color-theme-bg);
+    font-weight: bold;
+}
+
+button:hover {
+    box-shadow: 0 0 20px black;
+    transform: scale(1.1);
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    cursor: pointer;
+}
+
+button:active {
+    background-color: var(--color-theme-active);
+    transition: all 0.25s;
+    -webkit-transition: all 0.25s;
+    box-shadow: none;
+    transform: scale(0.98);
+}
+
+button:focus, button:active {
+    user-select: none;
+    outline: none !important;
+    -webkit-tap-highlight-color: transparent;
+}
+
+button, 
+button:active, 
+button:focus,
+a, 
+input, 
+textarea {
+    -webkit-tap-highlight-color: rgba(0,0,0,0) !important;
+    -webkit-tap-highlight-color: transparent !important;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+
+
+
+@media (max-width:480px) {
+    body {
+        padding: 10px;
+    }
+    footer {
+      padding-top: 15vh;
+    }
+
+    #profile {
+      width: 5.0vh;
+      height: 5.0vh;
+    }
+}
